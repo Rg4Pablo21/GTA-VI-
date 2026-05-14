@@ -1,5 +1,8 @@
 {
 	"_variables": {
-		"lastUpdateCheck": 1776950334973
+		"lastUpdateCheck": 1778161627280
+	},
+	"devToolbar": {
+		"enabled": false
 	}
 }
